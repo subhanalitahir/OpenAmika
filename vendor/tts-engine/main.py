@@ -1558,6 +1558,8 @@ class Server:
         import socketio
         from aiohttp import web
 
+import utils.transport
+import utils.session
         if not self.speakers:
             LOG.error("no speakers in %s (each needs character.json, the .ckpt/.pth weights and "
                       "references/emotions.json; run scripts/setup_tts.py)", self.args.speakers_dir)
